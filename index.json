@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1795983604268,
+ "updatedAt": 1796224988721,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25721,6 +25721,26 @@
    "image": "items/6b0c88f297ad2b.webp",
    "thumb": "thumbs/6b0c88f297ad2b.webp",
    "addedAt": 1795983602960
+  },
+  {
+   "id": "6b1037d9229381",
+   "name": "Distressed Vintage Layering",
+   "description": "A long, distressed tan trench coat is worn over a dark pinstripe vest and matching trousers with a burgundy turtleneck, accessorized with a flat cap, crossbody bag, and black high-top sneakers.",
+   "type": "vintage",
+   "gender": "unisex",
+   "image": "items/6b1037d9229381.webp",
+   "thumb": "thumbs/6b1037d9229381.webp",
+   "addedAt": 1796224985709
+  },
+  {
+   "id": "6b1037d9cb55b7",
+   "name": "Vintage Wool Worker",
+   "description": "A dark brown oversized wool coat is worn over a matching vest and loose-fitting trousers, paired with a brown newsboy cap and dark boots.",
+   "type": "vintage",
+   "gender": "unisex",
+   "image": "items/6b1037d9cb55b7.webp",
+   "thumb": "thumbs/6b1037d9cb55b7.webp",
+   "addedAt": 1796224985710
   }
  ],
  "categories": [
