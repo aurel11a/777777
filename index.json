@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1797349521118,
+ "updatedAt": 1797349664842,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25751,6 +25751,16 @@
    "image": "items/6b21608ee1e06e.webp",
    "thumb": "thumbs/6b21608ee1e06e.webp",
    "addedAt": 1797349518980
+  },
+  {
+   "id": "6b21611f2e5e75",
+   "name": "Mosswood Wayfarer",
+   "description": "An olive-green and cream linen tunic with gold leaf embroidery, layered under a fringed sage-green hooded capelet and split long vest, cinched with a double brown leather belt and pouch, and finished with leather bracers, fingerless gloves, and laced brown knee-high boots adorned with leaf trim.",
+   "type": "fantasy",
+   "gender": "female",
+   "image": "items/6b21611f2e5e75.webp",
+   "thumb": "thumbs/6b21611f2e5e75.webp",
+   "addedAt": 1797349663538
   }
  ],
  "categories": [
