@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1797709152083,
+ "updatedAt": 1797709365561,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25791,6 +25791,16 @@
    "image": "items/6b26dd5fcf6bcf.webp",
    "thumb": "thumbs/6b26dd5fcf6bcf.webp",
    "addedAt": 1797709151176
+  },
+  {
+   "id": "6b26de34d262d8",
+   "name": "Opalescent Blossom",
+   "description": "A floor-length, iridescent champagne-white gown featuring a pleated sweetheart bodice, off-the-shoulder draped sleeves, asymmetrical hip swags, and a cascading ruffled skirt accented with floral appliqués at the waist.",
+   "type": "fantasy",
+   "gender": "female",
+   "image": "items/6b26de34d262d8.webp",
+   "thumb": "thumbs/6b26de34d262d8.webp",
+   "addedAt": 1797709364531
   }
  ],
  "categories": [
