@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1797709365561,
+ "updatedAt": 1797867504072,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25801,6 +25801,16 @@
    "image": "items/6b26de34d262d8.webp",
    "thumb": "thumbs/6b26de34d262d8.webp",
    "addedAt": 1797709364531
+  },
+  {
+   "id": "6b2947ee334ac8",
+   "name": "Frosted Acorn",
+   "description": "A cream linen button-down blouse with voluminous bishop sleeves paired with a calf-length, dark navy wool skirt featuring a tied waist sash, cream cable-knit knee-high socks, and brown felted bow-tie slippers.",
+   "type": "vintage",
+   "gender": "female",
+   "image": "items/6b2947ee334ac8.webp",
+   "thumb": "thumbs/6b2947ee334ac8.webp",
+   "addedAt": 1797867502980
   }
  ],
  "categories": [
