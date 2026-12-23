@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1797867504072,
+ "updatedAt": 1798055904953,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25811,6 +25811,16 @@
    "image": "items/6b2947ee334ac8.webp",
    "thumb": "thumbs/6b2947ee334ac8.webp",
    "addedAt": 1797867502980
+  },
+  {
+   "id": "6b2c27df5c3a72",
+   "name": "Cloudy Smoke Stroll",
+   "description": "A fluffy grey knit cardigan is layered over a fitted black scoop-neck top and high-waisted black flared pants, paired with glossy black pointed-toe pumps and a small black shoulder bag.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b2c27df5c3a72.webp",
+   "thumb": "thumbs/6b2c27df5c3a72.webp",
+   "addedAt": 1798055903960
   }
  ],
  "categories": [
