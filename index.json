@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798056077007,
+ "updatedAt": 1798056105460,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25861,6 +25861,16 @@
    "image": "items/6b2c288bb2137b.webp",
    "thumb": "thumbs/6b2c288bb2137b.webp",
    "addedAt": 1798056075618
+  },
+  {
+   "id": "6b2c28a880d594",
+   "name": "Espresso Tweed Daydream",
+   "description": "A dark brown plaid tweed jacket with gold buttons and chain trim is layered over a white collared shirt with a black ribbon bow and paired with a matching belted tweed mini skirt, sheer black tights, a black quilted chain-strap bag, and black patent slingback heels.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b2c28a880d594.webp",
+   "thumb": "thumbs/6b2c28a880d594.webp",
+   "addedAt": 1798056104599
   }
  ],
  "categories": [
