@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798056105460,
+ "updatedAt": 1798056159656,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25871,6 +25871,16 @@
    "image": "items/6b2c28a880d594.webp",
    "thumb": "thumbs/6b2c28a880d594.webp",
    "addedAt": 1798056104599
+  },
+  {
+   "id": "6b2c28de630456",
+   "name": "Cranberry Macaron Waltz",
+   "description": "A cream puff-sleeve blouse with a burgundy neck bow and ruffled cuffs is paired with a belted burgundy velvet mini skirt, white bow-patterned lace tights, glossy burgundy knee-high boots, and a matching burgundy beret with a bow.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b2c28de630456.webp",
+   "thumb": "thumbs/6b2c28de630456.webp",
+   "addedAt": 1798056158638
   }
  ],
  "categories": [
