@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798055938454,
+ "updatedAt": 1798055999951,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25831,6 +25831,16 @@
    "image": "items/6b2c2801f571d8.webp",
    "thumb": "thumbs/6b2c2801f571d8.webp",
    "addedAt": 1798055937494
+  },
+  {
+   "id": "6b2c283f5748bb",
+   "name": "Buttercream Cloud Stroll",
+   "description": "A beige fleece zip-up jacket with balloon sleeves is layered over a white top, a belted tan pleated mini skirt, and sheer black tights, accessorized with a chunky cream fringed scarf, ribbed cream leg warmers, and beige platform sneakers.",
+   "type": "outer",
+   "gender": "female",
+   "image": "items/6b2c283f5748bb.webp",
+   "thumb": "thumbs/6b2c283f5748bb.webp",
+   "addedAt": 1798055999113
   }
  ],
  "categories": [
