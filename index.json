@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798056159656,
+ "updatedAt": 1798056193981,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25881,6 +25881,16 @@
    "image": "items/6b2c28de630456.webp",
    "thumb": "thumbs/6b2c28de630456.webp",
    "addedAt": 1798056158638
+  },
+  {
+   "id": "6b2c2900b03598",
+   "name": "Snow Swan Serenade",
+   "description": "A white off-the-shoulder mini coat-dress with plush white fur trim at the neckline and cuffs is accented with a burgundy ribbon bow at the throat, opaque white tights, a structured burgundy top-handle bag, and white pointed-toe heels with burgundy fur pom-poms.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b2c2900b03598.webp",
+   "thumb": "thumbs/6b2c2900b03598.webp",
+   "addedAt": 1798056192993
   }
  ],
  "categories": [
