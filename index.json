@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798056262677,
+ "updatedAt": 1798056296473,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25911,6 +25911,16 @@
    "image": "items/6b2c294549b26f.webp",
    "thumb": "thumbs/6b2c294549b26f.webp",
    "addedAt": 1798056261761
+  },
+  {
+   "id": "6b2c296771b604",
+   "name": "Porcelain Swan Sonnet",
+   "description": "A cream turtleneck knit mini dress with dramatic cape sleeves and a subtle flared hem is paired with cream knee-high boots featuring black cap toes, complemented by a long layered pearl necklace, pearl stud earrings, and a cream satin bow accessory.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b2c296771b604.webp",
+   "thumb": "thumbs/6b2c296771b604.webp",
+   "addedAt": 1798056295638
   }
  ],
  "categories": [
