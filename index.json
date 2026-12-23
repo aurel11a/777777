@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798056224924,
+ "updatedAt": 1798056262677,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25901,6 +25901,16 @@
    "image": "items/6b2c292042b720.webp",
    "thumb": "thumbs/6b2c292042b720.webp",
    "addedAt": 1798056224026
+  },
+  {
+   "id": "6b2c294549b26f",
+   "name": "Bluebell Cupcake Whirl",
+   "description": "A dusty blue lace corset top with thin straps is paired with a white ruffled mini skirt featuring a pink bow, white over-the-knee ribbed socks, and dusty blue Mary Jane block-heel pumps, accessorized with a blue heart-shaped bag with a large bow and pearl strap, plus pearl jewelry.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b2c294549b26f.webp",
+   "thumb": "thumbs/6b2c294549b26f.webp",
+   "addedAt": 1798056261761
   }
  ],
  "categories": [
