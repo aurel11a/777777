@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798056193981,
+ "updatedAt": 1798056224924,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25891,6 +25891,16 @@
    "image": "items/6b2c2900b03598.webp",
    "thumb": "thumbs/6b2c2900b03598.webp",
    "addedAt": 1798056192993
+  },
+  {
+   "id": "6b2c292042b720",
+   "name": "Frosted Tiramisu Dream",
+   "description": "A plush cream fur jacket is paired with a white turtleneck top and a brown suede pleated mini skirt, complemented by cream leather knee-high stiletto boots, a matching cream shoulder bag, and gold jewelry.",
+   "type": "outer",
+   "gender": "female",
+   "image": "items/6b2c292042b720.webp",
+   "thumb": "thumbs/6b2c292042b720.webp",
+   "addedAt": 1798056224026
   }
  ],
  "categories": [
