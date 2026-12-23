@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798056029386,
+ "updatedAt": 1798056077007,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25851,6 +25851,16 @@
    "image": "items/6b2c285cf1b82c.webp",
    "thumb": "thumbs/6b2c285cf1b82c.webp",
    "addedAt": 1798056028496
+  },
+  {
+   "id": "6b2c288bb2137b",
+   "name": "Velvet Teacup Reverie",
+   "description": "A cream knit cardigan with a scalloped collar and a long lace-trimmed ribbon bow is paired with a dark brown A-line mini skirt, patterned white tights with delicate bows, and cream pointed-toe stiletto pumps.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b2c288bb2137b.webp",
+   "thumb": "thumbs/6b2c288bb2137b.webp",
+   "addedAt": 1798056075618
   }
  ],
  "categories": [
