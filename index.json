@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798401187781,
+ "updatedAt": 1798402814575,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -26481,6 +26481,16 @@
    "image": "items/6b316ca231881e.webp",
    "thumb": "thumbs/6b316ca231881e.webp",
    "addedAt": 1798401186787
+  },
+  {
+   "id": "6b3172fd63f92e",
+   "name": "Hogwarts Bluebell Eagle",
+   "description": "A black hooded robe with royal blue lining and an eagle crest layered over a pink buttoned cardigan, white collared shirt, navy-and-gold striped tie, and dark gray pleated mini skirt, paired with white knee-high socks and black Mary Jane shoes.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b3172fd63f92e.webp",
+   "thumb": "thumbs/6b3172fd63f92e.webp",
+   "addedAt": 1798402813656
   }
  ],
  "categories": [
