@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798395208836,
+ "updatedAt": 1798396020076,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -26181,6 +26181,46 @@
    "image": "items/6b31554739db30.webp",
    "thumb": "thumbs/6b31554739db30.webp",
    "addedAt": 1798395207861
+  },
+  {
+   "id": "6b3158733f9570",
+   "name": "Hogwarts Serpent Eclipse",
+   "description": "A long black velvet cloak with forest-green lining and silver embroidered serpent and sun motifs layered over a black high-collared double-breasted coat, waistcoat, pleated trousers with a silver pocket chain, and silver-embroidered black knee-high boots.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b3158733f9570.webp",
+   "thumb": "thumbs/6b3158733f9570.webp",
+   "addedAt": 1798396019151
+  },
+  {
+   "id": "6b315873f7764a",
+   "name": "Hogwarts Velvet Nocturne",
+   "description": "A long black wool coat featuring botanical jacquard trim and fringed scarf panels layered over a black button-down shirt with a silver chain necklace, black pleated wide-leg trousers, a black belt, and black leather loafers.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315873f7764a.webp",
+   "thumb": "thumbs/6b315873f7764a.webp",
+   "addedAt": 1798396019152
+  },
+  {
+   "id": "6b3158730fdc01",
+   "name": "Hogwarts Sage Starlight",
+   "description": "A sage green satin blouse with white star prints, a ruffled tie-neck with a star pin, and buttoned bishop sleeves paired with dark brown velvet wide-leg trousers, a brown belt, and brown Mary Jane heels.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b3158730fdc01.webp",
+   "thumb": "thumbs/6b3158730fdc01.webp",
+   "addedAt": 1798396019153
+  },
+  {
+   "id": "6b315873964d25",
+   "name": "Hogwarts Forest Jacquard",
+   "description": "A dark green botanical jacquard waistcoat with a gold pocket chain layered over a cream collared shirt and dark green tie, paired with black pleated wide-leg trousers and black leather lace-up shoes.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315873964d25.webp",
+   "thumb": "thumbs/6b315873964d25.webp",
+   "addedAt": 1798396019154
   }
  ],
  "categories": [
