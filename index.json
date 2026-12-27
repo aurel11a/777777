@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798397759138,
+ "updatedAt": 1798397812199,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -26331,6 +26331,16 @@
    "image": "items/6b315f3ececeb6.webp",
    "thumb": "thumbs/6b315f3ececeb6.webp",
    "addedAt": 1798397758097
+  },
+  {
+   "id": "6b315f72cee928",
+   "name": "Hogwarts Silver Serpent",
+   "description": "A black tailored coat with silver-embroidered lapels, cuffs, and a metallic serpent emblem with draped chains, layered over a matching buttoned waistcoat with a pocket chain, a white collared shirt, and a green and silver striped tie, paired with black pleated wide-leg trousers, a dark green-lined split tail, and black leather lace-up shoes.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315f72cee928.webp",
+   "thumb": "thumbs/6b315f72cee928.webp",
+   "addedAt": 1798397810875
   }
  ],
  "categories": [
