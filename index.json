@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798396020076,
+ "updatedAt": 1798396559299,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -26221,6 +26221,36 @@
    "image": "items/6b315873964d25.webp",
    "thumb": "thumbs/6b315873964d25.webp",
    "addedAt": 1798396019154
+  },
+  {
+   "id": "6b315a8eb21ee7",
+   "name": "Hogwarts Lionheart Leather",
+   "description": "A black leather high-collared tunic with silver-embroidered bracers, a burgundy sash, and a matching draped tabard featuring a silver lion crest, paired with black leather trousers, a scaled shoulder guard with a lion emblem, black gloves, a belted sword, and black knee-high leather boots.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315a8eb21ee7.webp",
+   "thumb": "thumbs/6b315a8eb21ee7.webp",
+   "addedAt": 1798396558421
+  },
+  {
+   "id": "6b315a8e10b5ab",
+   "name": "Hogwarts Emerald Bat",
+   "description": "A black asymmetrical tailcoat with silver star studs and a cross collar pin layered over a dark green sash with silver bat and crescent moon chains, matched with a long dark green cape, a black thigh belt with a green-gemmed cross charm, and black lace-up knee-high boots.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315a8e10b5ab.webp",
+   "thumb": "thumbs/6b315a8e10b5ab.webp",
+   "addedAt": 1798396558422
+  },
+  {
+   "id": "6b315a8e63271a",
+   "name": "Hogwarts Burgundy Phoenix",
+   "description": "A deep burgundy velvet long coat with dark fur trim on the collar and cuffs, silver frog closures, and embroidered phoenix and leaf motifs, paired with a matching belted tunic, black trousers, and black knee-high boots.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315a8e63271a.webp",
+   "thumb": "thumbs/6b315a8e63271a.webp",
+   "addedAt": 1798396558423
   }
  ],
  "categories": [
