@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798395178864,
+ "updatedAt": 1798395208836,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -26171,6 +26171,16 @@
    "image": "items/6b315529a0d466.webp",
    "thumb": "thumbs/6b315529a0d466.webp",
    "addedAt": 1798395177907
+  },
+  {
+   "id": "6b31554739db30",
+   "name": "Hogwarts Emerald Serpent",
+   "description": "A long black hooded cloak with dark green lining and a serpent crest layered over a charcoal gray waistcoat with a gold pocket chain, white collared shirt, green and silver striped tie, and matching fringed scarf, paired with black wide-leg trousers and black leather lace-up shoes.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b31554739db30.webp",
+   "thumb": "thumbs/6b31554739db30.webp",
+   "addedAt": 1798395207861
   }
  ],
  "categories": [
