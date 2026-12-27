@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798395136491,
+ "updatedAt": 1798395178864,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -26161,6 +26161,16 @@
    "image": "items/6b3154ff8543eb.webp",
    "thumb": "thumbs/6b3154ff8543eb.webp",
    "addedAt": 1798395135553
+  },
+  {
+   "id": "6b315529a0d466",
+   "name": "Hogwarts Rose Star",
+   "description": "A black sleeveless jumpsuit with wide-leg trousers layered over a pink satin blouse featuring voluminous balloon sleeves, a ruffled high collar with a long bow tie, and a gold star pin on the chest, paired with black lace-up heeled ankle boots.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b315529a0d466.webp",
+   "thumb": "thumbs/6b315529a0d466.webp",
+   "addedAt": 1798395177907
   }
  ],
  "categories": [
