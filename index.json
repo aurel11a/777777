@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798395047507,
+ "updatedAt": 1798395136491,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -26141,6 +26141,26 @@
    "image": "items/6b3154a6ce2b20.webp",
    "thumb": "thumbs/6b3154a6ce2b20.webp",
    "addedAt": 1798395046645
+  },
+  {
+   "id": "6b3154ffd74b77",
+   "name": "Hogwarts Herbology Star",
+   "description": "A dark green pinstriped waistcoat with a gold star pin and chain layered over a cream collared blouse with green leaf-embroidered bishop sleeves and gold-trimmed cuffs, paired with matching dark green wide-leg trousers featuring leaf embroidery, a brown belt, and dark brown lace-up heeled ankle boots.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b3154ffd74b77.webp",
+   "thumb": "thumbs/6b3154ffd74b77.webp",
+   "addedAt": 1798395135552
+  },
+  {
+   "id": "6b3154ff8543eb",
+   "name": "Hogwarts Botanical Star",
+   "description": "A dark green pinstriped waistcoat with a gold star pin and chain layered over a cream collared blouse with leaf-embroidered bishop sleeves and gold-trimmed cuffs, paired with a matching dark green pleated maxi skirt featuring leaf embroidery, a brown belt, and dark brown lace-up ankle boots.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b3154ff8543eb.webp",
+   "thumb": "thumbs/6b3154ff8543eb.webp",
+   "addedAt": 1798395135553
   }
  ],
  "categories": [
