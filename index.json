@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798394460182,
+ "updatedAt": 1798395047507,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -26111,6 +26111,36 @@
    "image": "items/6b31525bc8b440.webp",
    "thumb": "thumbs/6b31525bc8b440.webp",
    "addedAt": 1798394459240
+  },
+  {
+   "id": "6b3154a6c334f5",
+   "name": "Hogwarts Pine Scholar",
+   "description": "A dark green cable-knit buttoned cardigan layered over a white collared shirt with a brown tie, paired with dark gray pleated wide-leg trousers, a thin belt, and black leather loafers.",
+   "type": "casual",
+   "gender": "male",
+   "image": "items/6b3154a6c334f5.webp",
+   "thumb": "thumbs/6b3154a6c334f5.webp",
+   "addedAt": 1798395046643
+  },
+  {
+   "id": "6b3154a682c960",
+   "name": "Hogwarts Ivy Constellation",
+   "description": "A dark green pinstriped waistcoat with a gold star pin and chain layered over a cream shirt featuring green botanical-embroidered sleeves and gold-tipped collar, paired with matching dark green wide-leg trousers with leaf embroidery, a brown leather belt, and dark brown leather shoes.",
+   "type": "casual",
+   "gender": "male",
+   "image": "items/6b3154a682c960.webp",
+   "thumb": "thumbs/6b3154a682c960.webp",
+   "addedAt": 1798395046644
+  },
+  {
+   "id": "6b3154a6ce2b20",
+   "name": "Hogwarts Crimson Lion",
+   "description": "A deep red high-collared tunic coat with black clasps paired with black trousers, a long matching red cloak trimmed with brown faux fur, black belts with a silver buckle, and black leather knee-high boots.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b3154a6ce2b20.webp",
+   "thumb": "thumbs/6b3154a6ce2b20.webp",
+   "addedAt": 1798395046645
   }
  ],
  "categories": [
