@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798396559299,
+ "updatedAt": 1798397759138,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -26251,6 +26251,86 @@
    "image": "items/6b315a8e63271a.webp",
    "thumb": "thumbs/6b315a8e63271a.webp",
    "addedAt": 1798396558423
+  },
+  {
+   "id": "6b315f3eb92f4f",
+   "name": "Hogwarts Emerald Bat",
+   "description": "A black asymmetrical tailcoat with silver star studs and a cross collar pin layered over a dark green sash with silver bat and crescent moon chains, matched with a long dark green cape, a black thigh belt with a green-gemmed cross charm, and black lace-up knee-high boots.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315f3eb92f4f.webp",
+   "thumb": "thumbs/6b315f3eb92f4f.webp",
+   "addedAt": 1798397758090
+  },
+  {
+   "id": "6b315f3e8a1df7",
+   "name": "Hogwarts Serpent Eclipse",
+   "description": "A long black velvet cloak with forest-green lining and silver embroidered serpent and sun motifs layered over a black high-collared double-breasted coat, waistcoat, pleated trousers with a silver pocket chain, and silver-embroidered black knee-high boots.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315f3e8a1df7.webp",
+   "thumb": "thumbs/6b315f3e8a1df7.webp",
+   "addedAt": 1798397758091
+  },
+  {
+   "id": "6b315f3e19f083",
+   "name": "Hogwarts Starry Night",
+   "description": "A long black wool coat with a black fur collar and silver constellation embroidery on the lower panels layered over a black double-breasted suit with a star pin and chain, a black shirt, a dark patterned tie, black trousers, and black leather shoes.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315f3e19f083.webp",
+   "thumb": "thumbs/6b315f3e19f083.webp",
+   "addedAt": 1798397758092
+  },
+  {
+   "id": "6b315f3ebf0c7d",
+   "name": "Hogwarts Obsidian Fur",
+   "description": "A floor-length black fur coat draped over a black double-breasted suit with a silver star pin and chain, a black shirt with a dark patterned tie, black trousers, and black leather shoes.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315f3ebf0c7d.webp",
+   "thumb": "thumbs/6b315f3ebf0c7d.webp",
+   "addedAt": 1798397758093
+  },
+  {
+   "id": "6b315f3e43e563",
+   "name": "Hogwarts Charcoal Fur",
+   "description": "A long dark charcoal wool coat with an oversized brown fur collar and fur-trimmed front edges layered over a dark gray cable-knit turtleneck sweater, charcoal pleated wide-leg trousers, a black belt, black leather gloves, and black leather shoes.",
+   "type": "outer",
+   "gender": "male",
+   "image": "items/6b315f3e43e563.webp",
+   "thumb": "thumbs/6b315f3e43e563.webp",
+   "addedAt": 1798397758094
+  },
+  {
+   "id": "6b315f3e25ff48",
+   "name": "Hogwarts Dragon Cape",
+   "description": "A black double-breasted tunic with gold buttons and dragon-embroidered cuffs and collar layered under a burgundy fur-trimmed cape with silver dragon embroidery, paired with a brown leather belt, a belted sword, black gloves, black trousers with burgundy piping, and black knee-high boots.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315f3e25ff48.webp",
+   "thumb": "thumbs/6b315f3e25ff48.webp",
+   "addedAt": 1798397758095
+  },
+  {
+   "id": "6b315f3e4c6198",
+   "name": "Hogwarts Velvet Nocturne",
+   "description": "A long black wool coat featuring botanical jacquard trim and fringed scarf panels layered over a black button-down shirt with a silver chain necklace, black pleated wide-leg trousers, a black belt, and black leather loafers.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315f3e4c6198.webp",
+   "thumb": "thumbs/6b315f3e4c6198.webp",
+   "addedAt": 1798397758096
+  },
+  {
+   "id": "6b315f3ececeb6",
+   "name": "Hogwarts Burgundy Scale",
+   "description": "A black leather high-collared long coat with burgundy quilted scale-patterned chest and cuff panels, silver buttons, and a black belted waist, paired with black leather trousers, black gloves, and black knee-high leather boots.",
+   "type": "formal",
+   "gender": "male",
+   "image": "items/6b315f3ececeb6.webp",
+   "thumb": "thumbs/6b315f3ececeb6.webp",
+   "addedAt": 1798397758097
   }
  ],
  "categories": [
