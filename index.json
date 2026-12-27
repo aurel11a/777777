@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798056296473,
+ "updatedAt": 1798394195333,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -25921,6 +25921,136 @@
    "image": "items/6b2c296771b604.webp",
    "thumb": "thumbs/6b2c296771b604.webp",
    "addedAt": 1798056295638
+  },
+  {
+   "id": "6b315151f030b4",
+   "name": "Pinstripe Scholar",
+   "description": "A light blue pinstriped long-sleeve shirt paired with a black tie, black suspenders, high-waisted black shorts, sheer black tights, and knee-high black heeled boots with buckles, accessorized with a black belt, silver hoop earrings, a silver watch, and a black shoulder bag.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b315151f030b4.webp",
+   "thumb": "thumbs/6b315151f030b4.webp",
+   "addedAt": 1798394193772
+  },
+  {
+   "id": "6b3151511a6fec",
+   "name": "Latte Daydream",
+   "description": "A beige cropped blouse with a ruffled high collar and bishop sleeves paired with a matching button-detailed mini skirt and a lace waist belt, styled with beige over-the-knee socks, shearling-lined slide sandals with brown soles, and a cream top-handle handbag.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b3151511a6fec.webp",
+   "thumb": "thumbs/6b3151511a6fec.webp",
+   "addedAt": 1798394193773
+  },
+  {
+   "id": "6b315151f61cb0",
+   "name": "Lemon Meringue",
+   "description": "A pale yellow double-breasted mini coat dress with voluminous sleeves and a contrasting pink pointed collar tied with a bow, paired with pink ribbed over-the-knee socks, black leather gloves, and black patent stiletto pumps.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b315151f61cb0.webp",
+   "thumb": "thumbs/6b315151f61cb0.webp",
+   "addedAt": 1798394193774
+  },
+  {
+   "id": "6b3151515073af",
+   "name": "Snowy Marshmallow",
+   "description": "A cream quilted puffer jacket with a fluffy fur-trimmed hood layered over a white turtleneck and heather gray leggings, paired with cream ribbed leg warmers, matching cream slip-on shoes, a cream shoulder bag, and silver cubic zirconia stud earrings with a pendant necklace.",
+   "type": "outer",
+   "gender": "female",
+   "image": "items/6b3151515073af.webp",
+   "thumb": "thumbs/6b3151515073af.webp",
+   "addedAt": 1798394193775
+  },
+  {
+   "id": "6b315151cc9d02",
+   "name": "Champagne Snowdrift",
+   "description": "A beige faux-fur-trimmed jacket and a cream ribbed pom-pom beanie layered over a white turtleneck and a ruched satin lace-trimmed mini dress, paired with cream ribbed thigh-high socks, tan fur-cuffed platform boots, and a fuzzy mini handbag.",
+   "type": "outer",
+   "gender": "female",
+   "image": "items/6b315151cc9d02.webp",
+   "thumb": "thumbs/6b315151cc9d02.webp",
+   "addedAt": 1798394193776
+  },
+  {
+   "id": "6b315151d50bb4",
+   "name": "Oat Milk Cloud",
+   "description": "A fuzzy cream V-neck knit cardigan paired with taupe pleated wide-leg trousers, accented with a double-strapped dark brown leather belt set.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b315151d50bb4.webp",
+   "thumb": "thumbs/6b315151d50bb4.webp",
+   "addedAt": 1798394193777
+  },
+  {
+   "id": "6b315151ddf5c3",
+   "name": "Espresso Daydream",
+   "description": "A dark brown double-breasted blazer paired with a matching mini skirt and sheer dark brown tights, styled with cream knee-high heeled boots, a dark brown shoulder bag with gold hardware, and thin gold-framed glasses.",
+   "type": "formal",
+   "gender": "female",
+   "image": "items/6b315151ddf5c3.webp",
+   "thumb": "thumbs/6b315151ddf5c3.webp",
+   "addedAt": 1798394193778
+  },
+  {
+   "id": "6b315151b0aed3",
+   "name": "Peach Whimsy",
+   "description": "A sheer peach blouse with a bow-tied high neck and ribbon-cuffed billowy sleeves paired with dark gray wide-leg baggy jeans, styled with white platform sneakers and a small white shoulder bag.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b315151b0aed3.webp",
+   "thumb": "thumbs/6b315151b0aed3.webp",
+   "addedAt": 1798394193779
+  },
+  {
+   "id": "6b3151510bd82c",
+   "name": "Cranberry Frost",
+   "description": "A cream buttoned wool jacket layered over a burgundy knit sweater and white collared shirt, paired with faded gray wide-leg jeans and a matching burgundy fringed scarf.",
+   "type": "outer",
+   "gender": "female",
+   "image": "items/6b3151510bd82c.webp",
+   "thumb": "thumbs/6b3151510bd82c.webp",
+   "addedAt": 1798394193780
+  },
+  {
+   "id": "6b315151a3d7c8",
+   "name": "Toffee Truffle",
+   "description": "A fitted brown double-breasted peplum jacket with fluffy fur cuffs and a faux-fur collar paired with a beige and brown plaid mini skirt, cream slouchy platform boots, and a small brown chain-strap bag with a plush charm.",
+   "type": "outer",
+   "gender": "female",
+   "image": "items/6b315151a3d7c8.webp",
+   "thumb": "thumbs/6b315151a3d7c8.webp",
+   "addedAt": 1798394193781
+  },
+  {
+   "id": "6b315151e7eabc",
+   "name": "Midnight Marshmallow",
+   "description": "A cream bomber jacket layered over a white cable-knit sweater, paired with dark navy wide-leg jeans, white sneakers, a navy fringed scarf, and a matching navy shoulder bag.",
+   "type": "outer",
+   "gender": "female",
+   "image": "items/6b315151e7eabc.webp",
+   "thumb": "thumbs/6b315151e7eabc.webp",
+   "addedAt": 1798394193782
+  },
+  {
+   "id": "6b315151a6a8a5",
+   "name": "Periwinkle Breeze",
+   "description": "A light blue wrap-style blouse with a side tie and flared bell sleeves paired with faded blue wide-leg baggy jeans, white platform sneakers, a white shoulder bag, and a silver bow pendant necklace.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b315151a6a8a5.webp",
+   "thumb": "thumbs/6b315151a6a8a5.webp",
+   "addedAt": 1798394193783
+  },
+  {
+   "id": "6b3151517f6432",
+   "name": "Oatmeal Cashmere",
+   "description": "A cream ribbed tank top layered under a chunky knit cardigan with balloon sleeves, paired with matching cream knit wide-leg trousers and slip-on mules, accessorized with a beige belted bucket hat, a brown and cream top-handle handbag, and a gold clover pendant necklace.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b3151517f6432.webp",
+   "thumb": "thumbs/6b3151517f6432.webp",
+   "addedAt": 1798394193784
   }
  ],
  "categories": [
