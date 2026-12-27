@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1798397812199,
+ "updatedAt": 1798398587577,
  "items": [
   {
    "id": "6adcd607e0addc",
@@ -26341,6 +26341,86 @@
    "image": "items/6b315f72cee928.webp",
    "thumb": "thumbs/6b315f72cee928.webp",
    "addedAt": 1798397810875
+  },
+  {
+   "id": "6b31627a31bd71",
+   "name": "Hogwarts Honey Badger",
+   "description": "A dark brown hooded cloak with a mustard lining and badger crest layered over a brown waistcoat with a gold pocket chain, a cream ruffled-collar blouse with puff sleeves, a gold-and-brown striped tie, and a brown plaid maxi skirt with a mustard and lace underskirt, paired with brown lace-up boots.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b31627a31bd71.webp",
+   "thumb": "thumbs/6b31627a31bd71.webp",
+   "addedAt": 1798398586735
+  },
+  {
+   "id": "6b31627adba38d",
+   "name": "Hogwarts Autumn Capelet",
+   "description": "A short dark brown capelet with gold floral embroidery and a mustard ribbon bow layered over a cream ruffled-collar blouse with bishop sleeves, a brown buckled belt, a brown pleated maxi skirt, and brown lace-up boots.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b31627adba38d.webp",
+   "thumb": "thumbs/6b31627adba38d.webp",
+   "addedAt": 1798398586736
+  },
+  {
+   "id": "6b31627ad51a44",
+   "name": "Hogwarts Umber Waistcoat",
+   "description": "A brown buttoned waistcoat layered over a cream ruffled-collar blouse with bishop sleeves and a gold-and-brown striped tie, paired with a dark brown pleated high-low maxi skirt and brown lace-up boots.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b31627ad51a44.webp",
+   "thumb": "thumbs/6b31627ad51a44.webp",
+   "addedAt": 1798398586737
+  },
+  {
+   "id": "6b31627ac5f5da",
+   "name": "Hogwarts Cozy Acorn",
+   "description": "A chunky brown cable-knit cardigan with gold floral embroidery and buttons layered over a cream ruffled-collar blouse with a gold-and-brown striped tie and a brown pleated mini skirt, paired with brown ribbed leg warmers and brown lace-up boots.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b31627ac5f5da.webp",
+   "thumb": "thumbs/6b31627ac5f5da.webp",
+   "addedAt": 1798398586738
+  },
+  {
+   "id": "6b31627ac96597",
+   "name": "Hogwarts Rustic Braces",
+   "description": "A cream ruffled high-collar blouse with bishop sleeves and a gold-and-brown striped tie layered under brown leather suspenders and a double-buckled waist belt, paired with a brown brocade high-low maxi skirt and brown lace-up boots.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b31627ac96597.webp",
+   "thumb": "thumbs/6b31627ac96597.webp",
+   "addedAt": 1798398586739
+  },
+  {
+   "id": "6b31627af7f414",
+   "name": "Hogwarts Mustard Cable",
+   "description": "A mustard yellow cable-knit V-neck sweater vest with a badger crest layered over a cream ruffled-collar blouse and gold-and-brown striped tie, paired with a brown plaid pleated maxi skirt, a brown belt with a gold chain and medallion, a draped brown floral-embroidered knit shawl, and brown buckled lace-up boots.",
+   "type": "casual",
+   "gender": "female",
+   "image": "items/6b31627af7f414.webp",
+   "thumb": "thumbs/6b31627af7f414.webp",
+   "addedAt": 1798398586740
+  },
+  {
+   "id": "6b31627ac58ab9",
+   "name": "Hogwarts Golden Badger",
+   "description": "A dark brown hooded cape with gold floral embroidery and a badger crest layered over a cream blouse, a double-buckled brown belt, and a brown patterned maxi skirt, accessorized with a fringed gold-and-brown striped scarf and brown lace-up boots.",
+   "type": "outer",
+   "gender": "female",
+   "image": "items/6b31627ac58ab9.webp",
+   "thumb": "thumbs/6b31627ac58ab9.webp",
+   "addedAt": 1798398586741
+  },
+  {
+   "id": "6b31627aa59b71",
+   "name": "Hogwarts Harvest Scarf",
+   "description": "A dark brown hooded cloak with gold botanical embroidery and a badger crest layered over a buttoned brown waistcoat with a gold chain and a brown jacquard maxi skirt, paired with a fringed gold-and-brown badger scarf and brown lace-up boots.",
+   "type": "outer",
+   "gender": "female",
+   "image": "items/6b31627aa59b71.webp",
+   "thumb": "thumbs/6b31627aa59b71.webp",
+   "addedAt": 1798398586742
   }
  ],
  "categories": [
